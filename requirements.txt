@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+scikit-image
+pandas
+matplotlib
+seaborn
+reportlab
+pdf2image

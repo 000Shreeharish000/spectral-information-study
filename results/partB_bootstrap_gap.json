@@ -1,0 +1,52 @@
+{
+  "AnnualCrop": {
+    "mean_gap": 0.1506060606060606,
+    "ci_low": 0.07575757575757569,
+    "ci_high": 0.24242424242424243
+  },
+  "Forest": {
+    "mean_gap": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  "HerbaceousVegetation": {
+    "mean_gap": 0.24008333333333332,
+    "ci_low": 0.13636363636363635,
+    "ci_high": 0.3484848484848485
+  },
+  "Highway": {
+    "mean_gap": 0.015204545454545443,
+    "ci_low": 0.0,
+    "ci_high": 0.045454545454545414
+  },
+  "Industrial": {
+    "mean_gap": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  "Pasture": {
+    "mean_gap": 0.2881515151515151,
+    "ci_low": 0.18181818181818177,
+    "ci_high": 0.40909090909090906
+  },
+  "PermanentCrop": {
+    "mean_gap": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  "Residential": {
+    "mean_gap": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  "River": {
+    "mean_gap": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  "SeaLake": {
+    "mean_gap": 0.015128787878787879,
+    "ci_low": 0.0,
+    "ci_high": 0.045454545454545525
+  }
+}

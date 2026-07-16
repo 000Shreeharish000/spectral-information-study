@@ -1,0 +1,11 @@
+class,cluster,acc_full_multispectral,acc_rgb_only,accuracy_gap
+Pasture,vegetation,0.9696969696969697,0.6818181818181818,0.28787878787878796
+HerbaceousVegetation,vegetation,1.0,0.7575757575757576,0.24242424242424243
+AnnualCrop,vegetation,0.9393939393939394,0.7878787878787878,0.1515151515151516
+Highway,built,1.0,0.9848484848484849,0.015151515151515138
+SeaLake,water/other,0.9696969696969697,0.9545454545454546,0.015151515151515138
+Forest,water/other,1.0,1.0,0.0
+Industrial,built,1.0,1.0,0.0
+PermanentCrop,vegetation,1.0,1.0,0.0
+Residential,built,1.0,1.0,0.0
+River,water/other,1.0,1.0,0.0

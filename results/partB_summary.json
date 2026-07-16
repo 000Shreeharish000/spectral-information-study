@@ -1,0 +1,6 @@
+{
+  "vegetation_cluster_mean_gap": 0.1704545454545455,
+  "built_cluster_mean_gap": 0.005050505050505046,
+  "overall_full_acc": 0.9878787878787879,
+  "overall_rgb_acc": 0.9166666666666666
+}
